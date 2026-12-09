@@ -7,7 +7,7 @@
     <GoodsType>Логистика и склад</GoodsType>
     <GoodsSubType>Склады и хранение</GoodsSubType>
     <Title>Еврокуб для дизельного топлива 1000 л</Title>
-    <Description><![CDATA[<p><strong>🛢 1000 литров в одном еврокубе!</strong></p><p><strong>Металлическая обрешётка вокруг резервуара!</strong></p><p><strong>Запас ДТ для хозяйства или рабочей площадки!</strong></p><p>Еврокуб на 1 м³ для хранения дизельного топлива. Подойдёт, если ёмкость нужна отдельно, а насос и заправочный узел уже есть или будут подбираться позже.</p><p><strong>ХАРАКТЕРИСТИКИ</strong><br>• Объём — 1000 л<br>• Габариты (Д × Ш × В) — 1200 × 1000 × 1160 мм<br>• Вес пустой ёмкости — 50 кг<br>• Корпус — полиэтилен в металлической обрешётке</p><p><strong>ЦЕНА И ЗАКАЗ</strong><br>Цена по каталогу — от 7 000 ₽. Напишите, сколько ёмкостей нужно. Уточним цену за единицу, комплектацию и условия получения.</p><p><strong>О КОМПАНИИ</strong><br>ООО «Газтранснефть» поставляет нефтепродукты и оборудование для хранения и выдачи дизтоплива. У компании собственная нефтебаза и парк бензовозов.</p><p>еврокуб для ДТ, IBC-контейнер 1000 л, бак для солярки, резервуар для дизтоплива</p>]]></Description>
+    <Description><![CDATA[<p><strong>🛢 1000 ЛИТРОВ ДИЗТОПЛИВА В ОДНОЙ ЁМКОСТИ!</strong></p><p><strong>🛡 ПОЛИЭТИЛЕНОВЫЙ БАК В МЕТАЛЛИЧЕСКОЙ ОБРЕШЁТКЕ!</strong></p><p><strong>🔧 СЛИВНОЙ КРАН ВНИЗУ, ЗАЛИВНАЯ ГОРЛОВИНА СВЕРХУ!</strong></p><p>Прямоугольный еврокуб для хранения запаса дизельного топлива на территории хозяйства, техбазы или предприятия. Подходит, когда нужна отдельная ёмкость и вопрос с заправочным оборудованием решается отдельно.</p><p><strong>📋 ХАРАКТЕРИСТИКИ</strong></p><ul><li>Объём — 1000 л (1 м³).</li><li>Форма — прямоугольная.</li><li>Длина × ширина × высота — 1200 × 1000 × 1160 мм.</li><li>Масса пустой ёмкости — 50 кг.</li><li>Корпус — полиэтилен, снаружи металлическая обрешётка.</li></ul><p><strong>✅ ПРЕИМУЩЕСТВА</strong></p><ul><li>Металлический каркас окружает корпус бака, а основание выполнено в виде поддона.</li><li>К верхней горловине и нижнему крану можно подойти с разных сторон при планировании места хранения.</li><li>Размеры помогают заранее проверить, пройдёт ли еврокуб через проём или ворота.</li></ul><p><strong>💬 ЦЕНА И ЗАКАЗ</strong></p><p>Цена от 7 000 ₽ за ёмкость. Напишите количество, город и ваш вариант получения. Уточним наличие, стоимость и условия доставки или самовывоза.</p><p><strong>🏢 О КОМПАНИИ</strong></p><p>ООО «Газтранснефть» поставляет нефтепродукты и оборудование для хранения и выдачи дизельного топлива. У компании собственная нефтебаза и парк бензовозов. По оборудованию помогаем сверить объём резервуара, исполнение и комплектацию перед заказом.</p><p>Еврокуб для ДТ 1000 л, IBC-контейнер, полиэтиленовый бак 1 м³ для дизельного топлива.</p>]]></Description>
     <Condition>Новое</Condition>
     <Price>7000</Price>
     <Address>Москва</Address>
@@ -21,8 +21,21 @@
     <ReservoirType>Бак</ReservoirType>
     <StorageType>Резервуары и ёмкости</StorageType>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Volume>1</Volume>
+    <Form>Прямоугольная</Form>
+    <Length>1.2</Length>
+    <Width>1</Width>
+    <Height>1.16</Height>
     <Images>
-      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/photos/eurocube-1000.jpg"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%95%D0%B2%D1%80%D0%BE%D0%BA%D1%83%D0%B1%20%D0%B4%D0%BB%D1%8F%20%D0%94%D0%A2%201000%20%D0%BB/01-cover.jpg"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%95%D0%B2%D1%80%D0%BE%D0%BA%D1%83%D0%B1%20%D0%B4%D0%BB%D1%8F%20%D0%94%D0%A2%201000%20%D0%BB/02.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%95%D0%B2%D1%80%D0%BE%D0%BA%D1%83%D0%B1%20%D0%B4%D0%BB%D1%8F%20%D0%94%D0%A2%201000%20%D0%BB/03.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%95%D0%B2%D1%80%D0%BE%D0%BA%D1%83%D0%B1%20%D0%B4%D0%BB%D1%8F%20%D0%94%D0%A2%201000%20%D0%BB/04.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%95%D0%B2%D1%80%D0%BE%D0%BA%D1%83%D0%B1%20%D0%B4%D0%BB%D1%8F%20%D0%94%D0%A2%201000%20%D0%BB/05.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%95%D0%B2%D1%80%D0%BE%D0%BA%D1%83%D0%B1%20%D0%B4%D0%BB%D1%8F%20%D0%94%D0%A2%201000%20%D0%BB/06.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%95%D0%B2%D1%80%D0%BE%D0%BA%D1%83%D0%B1%20%D0%B4%D0%BB%D1%8F%20%D0%94%D0%A2%201000%20%D0%BB/07.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%95%D0%B2%D1%80%D0%BE%D0%BA%D1%83%D0%B1%20%D0%B4%D0%BB%D1%8F%20%D0%94%D0%A2%201000%20%D0%BB/08.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%95%D0%B2%D1%80%D0%BE%D0%BA%D1%83%D0%B1%20%D0%B4%D0%BB%D1%8F%20%D0%94%D0%A2%201000%20%D0%BB/09.png"/>
     </Images>
   </Ad>
   <Ad>
@@ -32,7 +45,7 @@
     <GoodsType>Логистика и склад</GoodsType>
     <GoodsSubType>Склады и хранение</GoodsSubType>
     <Title>Вертикальная ёмкость для ДТ ОВ 1000 л</Title>
-    <Description><![CDATA[<p><strong>📐 Тысяча литров на основании 104 × 104 см!</strong></p><p><strong>Вертикальный бак ОВ 1000 для хранения ДТ!</strong></p><p><strong>Проверьте место под ёмкость по точным размерам!</strong></p><p>ОВ 1000 — вертикальный резервуар для запаса дизельного топлива. При выборе места учитывайте высоту ёмкости 128 см и оставьте пространство для доступа к ней.</p><p><strong>ХАРАКТЕРИСТИКИ</strong><br>• Модель — ОВ 1000<br>• Объём — 1000 л<br>• Габариты (Д × Ш × В) — 1040 × 1040 × 1280 мм<br>• Вес пустой ёмкости — 22 кг<br>• Материал — полиэтилен</p><p><strong>ЦЕНА И ЗАКАЗ</strong><br>Цена по каталогу — от 14 000 ₽. Сообщите размеры площадки и сколько топлива планируете хранить. Сверим, подходит ли ОВ 1000, и уточним условия заказа.</p><p><strong>О КОМПАНИИ</strong><br>ООО «Газтранснефть» поставляет нефтепродукты и оборудование для хранения и выдачи дизтоплива. У компании собственная нефтебаза и парк бензовозов.</p><p>вертикальный бак для дизеля, ОВ 1000, топливная ёмкость 1 м³, полиэтиленовый резервуар для ДТ</p>]]></Description>
+    <Description><![CDATA[<p><strong>📐 1000 ЛИТРОВ ПРИ ШИРИНЕ 104 СМ!</strong></p><p><strong>🛢 ВЕРТИКАЛЬНЫЙ БАК ДЛЯ ЗАПАСА ДИЗЕЛЯ!</strong></p><p><strong>🔝 ВЕРХНЯЯ ГОРЛОВИНА ДЛЯ ЗАЛИВКИ!</strong></p><p>ОВ 1000 — вертикальная цилиндрическая ёмкость для дизтоплива. Подойдёт для хозяйственной площадки или технической базы, когда при выборе бака важны ширина и доступ сверху.</p><p><strong>📋 ХАРАКТЕРИСТИКИ</strong></p><ul><li>Модель — ОВ 1000.</li><li>Объём — 1000 л (1 м³).</li><li>Форма — цилиндрическая, вертикальная.</li><li>Длина × ширина × высота — 1040 × 1040 × 1280 мм.</li><li>Масса пустой ёмкости — 22 кг. Материал — полиэтилен.</li></ul><p><strong>✅ ПРЕИМУЩЕСТВА</strong></p><ul><li>Вертикальная компоновка позволяет планировать размещение на участке с ограниченной шириной.</li><li>Горловина выведена наверх, поэтому проще заранее предусмотреть доступ для заливки.</li><li>Масса пустого бака и его габариты известны до заказа, что удобно при планировании разгрузки.</li></ul><p><strong>💬 ЦЕНА И ЗАКАЗ</strong></p><p>Цена от 14 000 ₽. Сообщите размеры места, количество ёмкостей и адрес доставки. Сверим, подходит ли ОВ 1000 по габаритам, и уточним условия заказа.</p><p><strong>🏢 О КОМПАНИИ</strong></p><p>ООО «Газтранснефть» поставляет нефтепродукты и оборудование для хранения и выдачи дизельного топлива. У компании собственная нефтебаза и парк бензовозов. По оборудованию помогаем сверить объём резервуара, исполнение и комплектацию перед заказом.</p><p>Вертикальный бак для дизеля ОВ 1000, цилиндрическая ёмкость 1000 л, резервуар для ДТ 1 м³.</p>]]></Description>
     <Condition>Новое</Condition>
     <Price>14000</Price>
     <Address>Москва</Address>
@@ -46,8 +59,22 @@
     <ReservoirType>Бак</ReservoirType>
     <StorageType>Резервуары и ёмкости</StorageType>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Volume>1</Volume>
+    <Form>Цилиндрическая</Form>
+    <Length>1.04</Length>
+    <Width>1.04</Width>
+    <Height>1.28</Height>
+    <Country>Россия</Country>
     <Images>
-      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/photos/ov-1000.jpg"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%92%D0%B5%D1%80%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%91%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D1%8C%20%D0%9E%D0%92%201000/01-cover.jpg"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%92%D0%B5%D1%80%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%91%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D1%8C%20%D0%9E%D0%92%201000/02.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%92%D0%B5%D1%80%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%91%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D1%8C%20%D0%9E%D0%92%201000/03.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%92%D0%B5%D1%80%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%91%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D1%8C%20%D0%9E%D0%92%201000/04.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%92%D0%B5%D1%80%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%91%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D1%8C%20%D0%9E%D0%92%201000/05.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%92%D0%B5%D1%80%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%91%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D1%8C%20%D0%9E%D0%92%201000/06.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%92%D0%B5%D1%80%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%91%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D1%8C%20%D0%9E%D0%92%201000/07.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%92%D0%B5%D1%80%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%91%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D1%8C%20%D0%9E%D0%92%201000/08.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%92%D0%B5%D1%80%D1%82%D0%B8%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D1%91%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D1%8C%20%D0%9E%D0%92%201000/09.png"/>
     </Images>
   </Ad>
   <Ad>
@@ -57,7 +84,7 @@
     <GoodsType>Логистика и склад</GoodsType>
     <GoodsSubType>Склады и хранение</GoodsSubType>
     <Title>Горизонтальный бак для ДТ ОГ 500 л</Title>
-    <Description><![CDATA[<p><strong>📏 Высота бака всего 78 см!</strong></p><p><strong>Горизонтальная ёмкость на 500 литров!</strong></p><p><strong>Отдельный запас дизеля для небольшой площадки!</strong></p><p>ОГ 500 подойдёт, когда важна небольшая высота резервуара. Для размещения заложите 136 см по длине и 70 см по ширине, плюс место для доступа к ёмкости.</p><p><strong>ХАРАКТЕРИСТИКИ</strong><br>• Модель — ОГ 500<br>• Объём — 500 л<br>• Габариты (Д × Ш × В) — 1360 × 700 × 780 мм<br>• Вес пустой ёмкости — 17 кг<br>• Материал — полиэтилен</p><p><strong>ЦЕНА И ЗАКАЗ</strong><br>Цена по каталогу — от 9 000 ₽. Напишите, где планируете разместить бак. Подскажем, как заказать ОГ 500, и уточним условия получения.</p><p><strong>О КОМПАНИИ</strong><br>ООО «Газтранснефть» поставляет нефтепродукты и оборудование для хранения и выдачи дизтоплива. У компании собственная нефтебаза и парк бензовозов.</p><p>ОГ 500, горизонтальная ёмкость для солярки, пластиковый бак 500 л, резервуар для ДТ</p>]]></Description>
+    <Description><![CDATA[<p><strong>📏 ВЫСОТА БАКА ВСЕГО 78 СМ!</strong></p><p><strong>🛢 500 ЛИТРОВ ДИЗТОПЛИВА В ГОРИЗОНТАЛЬНОЙ ЁМКОСТИ!</strong></p><p><strong>🔝 ВЕРХНЯЯ ГОРЛОВИНА И ФОРМОВАННЫЕ ОПОРЫ!</strong></p><p>ОГ 500 подходит для запаса дизтоплива на ферме, техническом объекте или рабочей площадке. Горизонтальная форма удобна там, где пространство ограничено по высоте. Для доступа к крышке оставьте место над баком.</p><p><strong>📋 ХАРАКТЕРИСТИКИ</strong></p><ul><li>Модель — ОГ 500.</li><li>Объём — 500 л (0,5 м³).</li><li>Форма — горизонтальная цилиндрическая.</li><li>Длина × ширина × высота — 1360 × 700 × 780 мм.</li><li>Масса пустой ёмкости — 17 кг. Материал — полиэтилен.</li></ul><p><strong>✅ ПРЕИМУЩЕСТВА</strong></p><ul><li>При высоте 78 см бак можно рассмотреть для площадки с ограничением по высоте.</li><li>Опоры выполнены как часть корпуса. Рёбра и крышку можно рассмотреть на отдельных кадрах.</li><li>Ширина 70 см позволяет заранее проверить доступ к выбранному месту.</li></ul><p><strong>💬 ЦЕНА И ЗАКАЗ</strong></p><p>Цена от 9 000 ₽ за ёмкость. Напишите, куда нужен бак и сколько штук требуется. Подскажем по наличию, цене и получению.</p><p><strong>🏢 О КОМПАНИИ</strong></p><p>ООО «Газтранснефть» поставляет нефтепродукты и оборудование для хранения и выдачи дизельного топлива. У компании собственная нефтебаза и парк бензовозов. По оборудованию помогаем сверить объём резервуара, исполнение и комплектацию перед заказом.</p><p>ОГ 500, горизонтальная ёмкость для ДТ 500 л, пластиковый бак для солярки, резервуар 0,5 м³.</p>]]></Description>
     <Condition>Новое</Condition>
     <Price>9000</Price>
     <Address>Москва</Address>
@@ -71,6 +98,11 @@
     <ReservoirType>Бак</ReservoirType>
     <StorageType>Резервуары и ёмкости</StorageType>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Volume>0.5</Volume>
+    <Form>Цилиндрическая</Form>
+    <Length>1.36</Length>
+    <Width>0.7</Width>
+    <Height>0.78</Height>
     <Images>
       <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%95%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20DT%20OG%20500/01-cover.png"/>
       <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%95%D0%BC%D0%BA%D0%BE%D1%81%D1%82%D1%8C%20%D0%B4%D0%BB%D1%8F%20DT%20OG%20500/02-side-view.png"/>
@@ -88,7 +120,7 @@
     <GoodsType>Для автобизнеса</GoodsType>
     <GoodsSubType>Заправочное</GoodsSubType>
     <Title>Мини-АЗС для дизеля 1000 л, 12 В, МА 01</Title>
-    <Description><![CDATA[<p><strong>⛽ Собственная точка выдачи ДТ на 1000 литров!</strong></p><p><strong>Насос на 12 В для площадки с таким питанием!</strong></p><p><strong>Ручной пистолет в базовой комплектации!</strong></p><p>МА 01 можно подобрать для небольшой бригады или хозяйства, где дизельную технику заправляют на своей площадке. Подача топлива через ручной пистолет управляется оператором.</p><p><strong>ХАРАКТЕРИСТИКИ</strong><br>• Артикул — МА 01<br>• Резервуар — 1000 л<br>• Топливо — дизельное<br>• Питание насоса — 12 В<br>• Заправочный пистолет — ручной</p><p><strong>ЦЕНА И ЗАКАЗ</strong><br>Цена по каталогу — от 26 000 ₽. Напишите, какую технику заправляете и есть ли источник питания 12 В. Уточним состав комплекта и стоимость.</p><p><strong>О КОМПАНИИ</strong><br>ООО «Газтранснефть» поставляет нефтепродукты и оборудование для хранения и выдачи дизтоплива. У компании собственная нефтебаза и парк бензовозов.</p><p>дизельная мини-АЗС 1000 л, МА 01, заправка 12 В, топливный модуль с ручным пистолетом</p>]]></Description>
+    <Description><![CDATA[<p><strong>⛽ МИНИ-АЗС НА 1000 ЛИТРОВ С РУЧНЫМ ПИСТОЛЕТОМ!</strong></p><p><strong>🔋 ДИЗЕЛЬНЫЙ НАСОС С ПИТАНИЕМ 12 В!</strong></p><p><strong>🛢 БАК, НАСОС И ЗАПРАВОЧНЫЙ УЗЕЛ В ОДНОЙ КОМПЛЕКТАЦИИ!</strong></p><p>МА 01 — мини-АЗС на базе еврокуба для заправки дизельной техники на своей площадке. Рассмотрите её для небольшой бригады, хозяйства или рабочей базы, где предусмотрено питание 12 В.</p><p><strong>📋 ХАРАКТЕРИСТИКИ</strong></p><ul><li>Артикул — МА 01.</li><li>Резервуар — 1000 л.</li><li>Топливо — дизельное.</li><li>Питание насоса — 12 В.</li><li>Тип заправочного пистолета — ручной.</li></ul><p><strong>✅ ПРЕИМУЩЕСТВА</strong></p><ul><li>Ручной пистолет даёт оператору возможность управлять подачей топлива.</li><li>Резервуар в обрешётке и заправочный узел собраны в одном комплекте.</li><li>В галерее крупно показаны крепление узла, пистолет и нижний кран со шлангом.</li></ul><p><strong>💬 ЦЕНА И ЗАКАЗ</strong></p><p>Цена от 26 000 ₽. Сообщите, какую технику заправляете, есть ли питание 12 В и куда нужна доставка. Сверим комплектацию и расчёт.</p><p><strong>🏢 О КОМПАНИИ</strong></p><p>ООО «Газтранснефть» поставляет нефтепродукты и оборудование для хранения и выдачи дизельного топлива. У компании собственная нефтебаза и парк бензовозов. По оборудованию помогаем сверить объём резервуара, исполнение и комплектацию перед заказом.</p><p>Мини-АЗС МА 01, заправка на еврокубе 1000 л, топливораздаточный модуль 12 В, ручной пистолет для выдачи ДТ.</p>]]></Description>
     <Condition>Новое</Condition>
     <Price>26000</Price>
     <Address>Москва</Address>
@@ -107,7 +139,15 @@
     <TankType>Пластиковый</TankType>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
     <Images>
-      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/photos/ma-01.jpg"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2001%201000%20%D0%BB/01-cover.jpg"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2001%201000%20%D0%BB/02.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2001%201000%20%D0%BB/03.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2001%201000%20%D0%BB/04.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2001%201000%20%D0%BB/05.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2001%201000%20%D0%BB/06.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2001%201000%20%D0%BB/07.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2001%201000%20%D0%BB/08.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2001%201000%20%D0%BB/09.png"/>
     </Images>
   </Ad>
   <Ad>
@@ -117,7 +157,7 @@
     <GoodsType>Для автобизнеса</GoodsType>
     <GoodsSubType>Заправочное</GoodsSubType>
     <Title>Мини-АЗС для ДТ 1500 л, 220 В, МА 06</Title>
-    <Description><![CDATA[<p><strong>⚡ Заправочный модуль для площадки с сетью 220 В!</strong></p><p><strong>Подача насоса 60 литров в минуту!</strong></p><p><strong>Автоматический пистолет и ёмкость на 1500 л!</strong></p><p>МА 06 рассчитана на выдачу дизельного топлива от сети 220 В. Такой вариант можно рассмотреть для базы с техникой, где есть сетевое питание и требуется запас 1,5 м³.</p><p><strong>ХАРАКТЕРИСТИКИ</strong><br>• Артикул — МА 06<br>• Объём резервуара — 1500 л<br>• Топливо — дизельное<br>• Насос — 220 В, 60 л/мин по каталогу<br>• Заправочный пистолет — автоматический</p><p><strong>ЦЕНА И ЗАКАЗ</strong><br>Цена по каталогу — от 65 500 ₽. Сообщите, какой объём дизеля обычно выдаёте за смену. Сверим требования к насосу и комплектацию МА 06.</p><p><strong>О КОМПАНИИ</strong><br>ООО «Газтранснефть» поставляет нефтепродукты и оборудование для хранения и выдачи дизтоплива. У компании собственная нефтебаза и парк бензовозов.</p><p>МА 06, мини-заправка 1500 л, топливораздаточный модуль 220 В, дизельный насос 60 л/мин</p>]]></Description>
+    <Description><![CDATA[<p><strong>⚡ МИНИ-АЗС НА 1500 ЛИТРОВ ДЛЯ СЕТИ 220 В!</strong></p><p><strong>⛽ НАСОС С ПОДАЧЕЙ 60 Л/МИН ПО КАТАЛОГУ!</strong></p><p><strong>🚛 АВТОМАТИЧЕСКИЙ ПИСТОЛЕТ ДЛЯ ВЫДАЧИ ДТ!</strong></p><p>МА 06 рассчитана на хранение и выдачу дизельного топлива на собственной площадке. Это вариант для производственной базы или автопарка, где доступно сетевое питание и нужен резерв 1500 л.</p><p><strong>📋 ХАРАКТЕРИСТИКИ</strong></p><ul><li>Артикул — МА 06.</li><li>Горизонтальный резервуар — 1500 л.</li><li>Топливо — дизельное.</li><li>Насос — 220 В, 60 л/мин по каталогу.</li><li>Тип заправочного пистолета — автоматический.</li></ul><p><strong>✅ ПРЕИМУЩЕСТВА</strong></p><ul><li>Горизонтальный бак и заправочный модуль собраны в одном комплекте.</li><li>Насос рассчитан на питание от сети 220 В.</li><li>Паспортная подача помогает подобрать вариант под объём выдачи за смену. В галерее показаны блок, пистолет и верхняя крышка.</li></ul><p><strong>💬 ЦЕНА И ЗАКАЗ</strong></p><p>Цена от 65 500 ₽. Напишите, сколько топлива планируете выдавать за смену и где будет стоять станция. Уточним состав комплекта, наличие и доставку.</p><p><strong>🏢 О КОМПАНИИ</strong></p><p>ООО «Газтранснефть» поставляет нефтепродукты и оборудование для хранения и выдачи дизельного топлива. У компании собственная нефтебаза и парк бензовозов. По оборудованию помогаем сверить объём резервуара, исполнение и комплектацию перед заказом.</p><p>Мини-АЗС МА 06 на 1500 л, дизельная заправка 220 В, насос 60 л/мин, топливораздаточный модуль для автопарка.</p>]]></Description>
     <Condition>Новое</Condition>
     <Price>65500</Price>
     <Address>Москва</Address>
@@ -136,7 +176,15 @@
     <TankType>Пластиковый</TankType>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
     <Images>
-      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/photos/ma-06.jpg"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2006%201500%20%D0%BB/01-cover.jpg"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2006%201500%20%D0%BB/02.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2006%201500%20%D0%BB/03.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2006%201500%20%D0%BB/04.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2006%201500%20%D0%BB/05.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2006%201500%20%D0%BB/06.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2006%201500%20%D0%BB/07.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2006%201500%20%D0%BB/08.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2006%201500%20%D0%BB/09.png"/>
     </Images>
   </Ad>
   <Ad>
@@ -146,7 +194,7 @@
     <GoodsType>Для автобизнеса</GoodsType>
     <GoodsSubType>Заправочное</GoodsSubType>
     <Title>Мини-АЗС для ДТ 2000 л, 12/24 В, МА 03</Title>
-    <Description><![CDATA[<p><strong>🚜 Два кубометра дизельного топлива в одном резервуаре!</strong></p><p><strong>Заправочный насос 12/24 В!</strong></p><p><strong>Автоматический пистолет для выдачи ДТ!</strong></p><p>МА 03 — вариант для площадки, на которой нужен запас 2000 л. Уточните доступное напряжение до заказа, чтобы согласовать исполнение насоса под вашу точку заправки.</p><p><strong>ХАРАКТЕРИСТИКИ</strong><br>• Артикул — МА 03<br>• Объём резервуара — 2000 л<br>• Топливо — дизельное<br>• Насос — 40 л/мин, 12/24 В по каталогу<br>• Заправочный пистолет — автоматический</p><p><strong>ЦЕНА И ЗАКАЗ</strong><br>Цена по каталогу — от 62 000 ₽. Напишите, какое питание предусмотрено на площадке. Уточним исполнение МА 03, наличие и условия заказа.</p><p><strong>О КОМПАНИИ</strong><br>ООО «Газтранснефть» поставляет нефтепродукты и оборудование для хранения и выдачи дизтоплива. У компании собственная нефтебаза и парк бензовозов.</p><p>МА 03, дизельная заправка 2000 л, мини-АЗС 12/24 В, топливораздаточный комплект 2 м³</p>]]></Description>
+    <Description><![CDATA[<p><strong>🛢 2000 ЛИТРОВ ДИЗЕЛЯ В ОДНОМ ВЕРТИКАЛЬНОМ РЕЗЕРВУАРЕ!</strong></p><p><strong>🔋 НАСОС 12/24 В ПО КАТАЛОГУ!</strong></p><p><strong>⛽ АВТОМАТИЧЕСКИЙ ПИСТОЛЕТ ДЛЯ ДИЗЕЛЬНОЙ ТЕХНИКИ!</strong></p><p>МА 03 — мини-АЗС для базы или рабочей площадки, где нужен запас 2000 л и заправочный узел с питанием 12 или 24 В. Доступное напряжение лучше указать при заказе, чтобы согласовать исполнение.</p><p><strong>📋 ХАРАКТЕРИСТИКИ</strong></p><ul><li>Артикул — МА 03.</li><li>Вертикальный резервуар — 2000 л.</li><li>Топливо — дизельное.</li><li>Насос — 12/24 В, 40 л/мин по каталогу.</li><li>Тип заправочного пистолета — автоматический.</li></ul><p><strong>✅ ПРЕИМУЩЕСТВА</strong></p><ul><li>Резервуар на 2 м³ и заправочный узел входят в одну комплектацию.</li><li>Вертикальное исполнение удобно учитывать при планировании места под станцию.</li><li>Пистолет, шланг и насос показаны на отдельных кадрах, чтобы можно было рассмотреть их до заказа.</li></ul><p><strong>💬 ЦЕНА И ЗАКАЗ</strong></p><p>Цена от 62 000 ₽. Сообщите, какое напряжение есть на площадке, какую технику нужно заправлять и куда доставить комплект. Уточним исполнение и стоимость.</p><p><strong>🏢 О КОМПАНИИ</strong></p><p>ООО «Газтранснефть» поставляет нефтепродукты и оборудование для хранения и выдачи дизельного топлива. У компании собственная нефтебаза и парк бензовозов. По оборудованию помогаем сверить объём резервуара, исполнение и комплектацию перед заказом.</p><p>Мини-АЗС МА 03 на 2000 л, дизельная заправка 12/24 В, насос 40 л/мин, вертикальный топливораздаточный комплект.</p>]]></Description>
     <Condition>Новое</Condition>
     <Price>62000</Price>
     <Address>Москва</Address>
@@ -165,7 +213,15 @@
     <TankType>Пластиковый</TankType>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
     <Images>
-      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/photos/ma-03.jpg"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2003%202000%20%D0%BB%2012-24%20%D0%92/01-cover.jpg"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2003%202000%20%D0%BB%2012-24%20%D0%92/02.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2003%202000%20%D0%BB%2012-24%20%D0%92/03.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2003%202000%20%D0%BB%2012-24%20%D0%92/04.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2003%202000%20%D0%BB%2012-24%20%D0%92/05.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2003%202000%20%D0%BB%2012-24%20%D0%92/06.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2003%202000%20%D0%BB%2012-24%20%D0%92/07.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2003%202000%20%D0%BB%2012-24%20%D0%92/08.png"/>
+      <Image url="https://raw.githubusercontent.com/EwgeIIIa/Avito-feeds/main/Gaztransneft/%D0%9C%D0%B8%D0%BD%D0%B8-%D0%90%D0%97%D0%A1%20%D0%9C%D0%90%2003%202000%20%D0%BB%2012-24%20%D0%92/09.png"/>
     </Images>
   </Ad>
 </Ads>
