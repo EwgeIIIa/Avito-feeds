@@ -205056,6 +205056,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Шебекино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-857c1ed0724a31</Id>
@@ -205090,6 +205097,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дятьково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-4ae106d16e764b</Id>
@@ -205124,6 +205138,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Клинцы</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-f21784c99a8a80</Id>
@@ -205158,6 +205179,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Новозыбков</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-a66c5cfdd85a8f</Id>
@@ -205192,6 +205220,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Вязники</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-ade4feb547dd6e</Id>
@@ -205226,6 +205261,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Гусь-Хрустальный</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-0b52115c4dc016</Id>
@@ -205260,6 +205302,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Котельниково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-a689a3309b7698</Id>
@@ -205294,6 +205343,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Петров Вал</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-37e4a99efc351b</Id>
@@ -205328,6 +205384,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Шацк</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-e59d0d62854e8d</Id>
@@ -205362,6 +205425,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Бутурлиновка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-3ff6e7ee683987</Id>
@@ -205396,6 +205466,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Воронеж</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-13ebf7c1d496ff</Id>
@@ -205430,6 +205507,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Поворино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-3bd5361635c053</Id>
@@ -205464,6 +205548,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Донецкая обл., Донецк</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-e91901762b6a40</Id>
@@ -205498,6 +205589,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Мелитополь</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-e2825ba503790b</Id>
@@ -205532,6 +205630,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ивановская обл., Родники</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-a4553118d97dd2</Id>
@@ -205566,6 +205671,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Тейково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-6e92e65f7ec69c</Id>
@@ -205600,6 +205712,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Черкесск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-21ebf564c943a5</Id>
@@ -205634,6 +205753,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Вятские Поляны</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-f5bd73f00bd504</Id>
@@ -205668,6 +205794,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Киров</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-bbd806aad9cf8d</Id>
@@ -205702,6 +205835,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Кирово-Чепецк</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-d5106c45f44352</Id>
@@ -205736,6 +205876,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Кирс</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-1cdda222db2cae</Id>
@@ -205770,6 +205917,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Котельнич</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-051b2b102f61e7</Id>
@@ -205804,6 +205958,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Луза</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-76a0c10341ef4b</Id>
@@ -205838,6 +205999,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Малмыж</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-7a38e3d736b9a8</Id>
@@ -205872,6 +206040,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Мураши</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-cd9d8f111ea337</Id>
@@ -205906,6 +206081,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Нолинск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-38da7ea60e87d8</Id>
@@ -205940,6 +206122,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Омутнинск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-a28e5cd0331154</Id>
@@ -205974,6 +206163,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Орлов</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-f20e5968e0710e</Id>
@@ -206008,6 +206204,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Сосновка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-3355aa1c498a4c</Id>
@@ -206042,6 +206245,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Уржум</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-f8f64d13196927</Id>
@@ -206076,6 +206286,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Апшеронск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-382e67a24af311</Id>
@@ -206110,6 +206327,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Краснодар</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-25d4670dfa579c</Id>
@@ -206144,6 +206368,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Приморско-Ахтарск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-ed3bfe5fc15193</Id>
@@ -206178,6 +206409,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Задонск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-f5731937ae8ae5</Id>
@@ -206212,6 +206450,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Луганск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-4e6111794a0a36</Id>
@@ -206246,6 +206491,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Мариуполь</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-b6d26e86679510</Id>
@@ -206280,6 +206532,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ватутинки</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-7a6612891876d6</Id>
@@ -206314,6 +206573,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Кокошкино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-4c2e66cc45f124</Id>
@@ -206348,6 +206614,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Знамя Октября</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-c217fbb52e434d</Id>
@@ -206382,6 +206655,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Коммунарка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-96ab42a5686437</Id>
@@ -206416,6 +206696,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>ЛМС</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-c0195e003e165c</Id>
@@ -206450,6 +206737,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Троицк</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-2f0a6e643b2f48</Id>
@@ -206484,6 +206778,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Апрелевка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-010f27bd36ffc1</Id>
@@ -206518,6 +206819,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Белоозёрский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-20977260aa30ed</Id>
@@ -206552,6 +206860,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Бронницы</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-1d922766624774</Id>
@@ -206586,6 +206901,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Верея</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-a3b176769606bc</Id>
@@ -206620,6 +206942,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Волоколамск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-815afda1da2f07</Id>
@@ -206654,6 +206983,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Высоковск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-138d6240608d9b</Id>
@@ -206688,6 +207024,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Голицыно</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-8ac388d9d3a260</Id>
@@ -206722,6 +207065,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Большое Буньково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-2a640152a6065a</Id>
@@ -206756,6 +207106,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Давыдово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-f60b41251ca3f1</Id>
@@ -206790,6 +207147,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Демихово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-69c6d51b81392c</Id>
@@ -206824,6 +207188,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Островцы</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-de421148765093</Id>
@@ -206858,6 +207229,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Чёрное</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-081c5e8a368b8b</Id>
@@ -206892,6 +207270,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Щербинка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-4a771fe350b6ad</Id>
@@ -206926,6 +207311,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Яковлевское</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-c8cc48e2b5cf3e</Id>
@@ -206960,6 +207352,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дедовск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-bd23f81ea3c7f4</Id>
@@ -206994,6 +207393,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дзержинский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-261c93323d1cc0</Id>
@@ -207028,6 +207434,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дмитров</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-c9a17daddd3cd4</Id>
@@ -207062,6 +207475,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Загорянский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-c34a1af0de44b6</Id>
@@ -207096,6 +207516,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Красково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-34e3ff6e8ebfd4</Id>
@@ -207130,6 +207557,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Кратово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-db93238e0388a3</Id>
@@ -207164,6 +207598,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Лесной Городок</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-2606947bba019c</Id>
@@ -207198,6 +207639,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Поварово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-892077b52eac89</Id>
@@ -207232,6 +207680,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Московская обл., Родники</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-1884b57ebe3db1</Id>
@@ -207266,6 +207721,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Снегири</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-77750869382c53</Id>
@@ -207300,6 +207762,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Удельная</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-eee69a7b244f79</Id>
@@ -207334,6 +207803,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дрезна</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-84800ac427ff41</Id>
@@ -207368,6 +207844,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Егорьевск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-3224071cd6f992</Id>
@@ -207402,6 +207885,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Зарайск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-91bb81c80ec51f</Id>
@@ -207436,6 +207926,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Звенигород</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-950521fbb41e98</Id>
@@ -207470,6 +207967,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ивантеевка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-7f29bc4603c288</Id>
@@ -207504,6 +208008,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Истра</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-20b19f879b00cc</Id>
@@ -207538,6 +208049,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Кашира</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-1c5cb7a9d735e7</Id>
@@ -207572,6 +208090,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Краснозаводск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-37b95819c9138f</Id>
@@ -207606,6 +208131,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Краснознаменск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-36c86dae0eedbb</Id>
@@ -207640,6 +208172,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Кубинка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-c8386e015fb179</Id>
@@ -207674,6 +208213,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Куровское</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-78c42ff16d5825</Id>
@@ -207708,6 +208254,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ликино-Дулёво</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-a8fa32ed41c918</Id>
@@ -207742,6 +208295,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Лобня</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-395a9ab736ce47</Id>
@@ -207776,6 +208336,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Лосино-Петровский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-e82f14b1a5df31</Id>
@@ -207810,6 +208377,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Луховицы</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-35f8c96b1b8a20</Id>
@@ -207844,6 +208418,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Можайск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-1d63c56843b456</Id>
@@ -207878,6 +208459,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Озёры</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-749be9f2e61e4c</Id>
@@ -207912,6 +208500,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Павловский Посад</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-13821808994f5e</Id>
@@ -207946,6 +208541,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Андреевка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-d5071da694f588</Id>
@@ -207980,6 +208582,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Калининец</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-290afe409d4e5e</Id>
@@ -208014,6 +208623,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Новоивановское</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-504841fbf89d82</Id>
@@ -208048,6 +208664,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Серебряные Пруды</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-fa9989cba17266</Id>
@@ -208082,6 +208705,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Старый Городок</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-1c12e1addf00f9</Id>
@@ -208116,6 +208746,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Сычёво</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-35e734bc15dc37</Id>
@@ -208150,6 +208787,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Томилино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-6426521881e40b</Id>
@@ -208184,6 +208828,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Троицкое</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-e7884885bf34d8</Id>
@@ -208218,6 +208869,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Пересвет</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-02cde322a024d1</Id>
@@ -208252,6 +208910,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Авсюнино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-d8ed9601520a72</Id>
@@ -208286,6 +208951,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Барвиха</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-a1a3e0f7bf1f85</Id>
@@ -208320,6 +208992,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Биокомбината</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-8d9c397137aa66</Id>
@@ -208354,6 +209033,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Большевик</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-3583813c623b63</Id>
@@ -208388,6 +209074,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Володарского</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-66785cd590dd0a</Id>
@@ -208422,6 +209115,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Глебовский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-c98e68516104e1</Id>
@@ -208456,6 +209156,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Горки-10</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-1a21271a7b9fe2</Id>
@@ -208490,6 +209197,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дорохово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-7865afa9fadb11</Id>
@@ -208524,6 +209238,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дружба</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-dd93324a5c97f1</Id>
@@ -208558,6 +209279,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дубовая Роща</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-38bbb9ddbf2319</Id>
@@ -208592,6 +209320,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Лесные Поляны</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-98efe40bff9c7a</Id>
@@ -208626,6 +209361,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Любучаны</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-7cd4966f65b16d</Id>
@@ -208660,6 +209402,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Новосиньково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-508db5f8b02f52</Id>
@@ -208694,6 +209443,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Оболенск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-610ddb418abdaf</Id>
@@ -208728,6 +209484,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Первомайский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-51672185806b78</Id>
@@ -208762,6 +209525,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Пролетарский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-93f3f5077b4016</Id>
@@ -208796,6 +209566,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Развилка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-37ca171d959b08</Id>
@@ -208830,6 +209607,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Реммаш</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-5812336751fdae</Id>
@@ -208864,6 +209648,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Старый Городок</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-4981acbc3c3ff7</Id>
@@ -208898,6 +209689,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Шатурторф</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-e4247779c0a7d4</Id>
@@ -208932,6 +209730,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Электроизолятор</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-04ed792f48750b</Id>
@@ -208966,6 +209771,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Протвино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-aa1c00518bf25d</Id>
@@ -209000,6 +209812,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Пушкино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-3320ea8a6371af</Id>
@@ -209034,6 +209853,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Пущино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-96ecd39d47e453</Id>
@@ -209068,6 +209894,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Рошаль</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-12c4d3a0c7c033</Id>
@@ -209102,6 +209935,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Белоомут</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-fba7039ca983fc</Id>
@@ -209136,6 +209976,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Богородское</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-dcd56b5ef5f47d</Id>
@@ -209170,6 +210017,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Большие Вязёмы</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-b9d39969574d43</Id>
@@ -209204,6 +210058,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Большие Дворы</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-fd65ae779ee4db</Id>
@@ -209238,6 +210099,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Быково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-c333d3e27047b9</Id>
@@ -209272,6 +210140,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Вербилки</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-da9a4ae96b876f</Id>
@@ -209306,6 +210181,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Деденево</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-da4ba71426c2db</Id>
@@ -209340,6 +210222,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Запрудня</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-d34653424451a5</Id>
@@ -209374,6 +210263,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Заречье</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-dd8ccddb370e35</Id>
@@ -209408,6 +210304,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Икша</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-89331baf16dfea</Id>
@@ -209442,6 +210345,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ильинский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-afe986deda3ff4</Id>
@@ -209476,6 +210386,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>имени Воровского</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-4f9790bc68dd35</Id>
@@ -209510,6 +210427,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Лесной</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-a303ba18560915</Id>
@@ -209544,6 +210468,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Лотошино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-e4a4f2f37829d0</Id>
@@ -209578,6 +210509,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Малаховка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-0aa4f583344e04</Id>
@@ -209612,6 +210550,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Малино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-8cb118244a9c3a</Id>
@@ -209646,6 +210591,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Менделеево</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-cfb38196170063</Id>
@@ -209680,6 +210632,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Михнево</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-cde0ce64f78aa0</Id>
@@ -209714,6 +210673,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Монино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-a367dcdfacc255</Id>
@@ -209748,6 +210714,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Нахабино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-9da68b905689f7</Id>
@@ -209782,6 +210755,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Некрасовский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-241af0407a595b</Id>
@@ -209816,6 +210796,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Обухово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-b5a12f9d877a43</Id>
@@ -209850,6 +210837,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Октябрьский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-778e62e94710ae</Id>
@@ -209884,6 +210878,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Правдинский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-4b6e464e6bc9ad</Id>
@@ -209918,6 +210919,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Решетниково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-9feb2d93b9cf41</Id>
@@ -209952,6 +210960,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ржавки</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-d0a68e1a8a71d4</Id>
@@ -209986,6 +211001,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Свердловский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-e391ebba043d6c</Id>
@@ -210020,6 +211042,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Селятино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-1f0c10f19b3b8a</Id>
@@ -210054,6 +211083,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Скоропусковский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-51442d74a3117d</Id>
@@ -210088,6 +211124,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Столбовая</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-f9df5cd7566ed0</Id>
@@ -210122,6 +211165,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Сычёво</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-3b78c710be8c63</Id>
@@ -210156,6 +211206,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Тучково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-8971d2ec7fac51</Id>
@@ -210190,6 +211247,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Уваровка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-34282b476666cb</Id>
@@ -210224,6 +211288,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Фряново</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-4abf1a7e1720f8</Id>
@@ -210258,6 +211329,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Хорлово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-bfd3ee3c27f3b4</Id>
@@ -210292,6 +211370,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Черусти</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-a8a312e3e00b81</Id>
@@ -210326,6 +211411,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Шаховская</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-cf1a23803533f0</Id>
@@ -210360,6 +211452,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Руза</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-8f2ef6b6cf6d73</Id>
@@ -210394,6 +211493,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Воскресенское</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-c4b7e3c0e0008b</Id>
@@ -210428,6 +211534,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Марфино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-da739cb456aa81</Id>
@@ -210462,6 +211575,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Новопетровское</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-3e6162dcc804a6</Id>
@@ -210496,6 +211616,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Павловская Слобода</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-ca49127c3c0f5e</Id>
@@ -210530,6 +211657,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Речицы</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-7fbae0e8e8928e</Id>
@@ -210564,6 +211698,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Рогачёво</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-2af448f434919f</Id>
@@ -210598,6 +211739,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Рождествено</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-3b1d03f7725560</Id>
@@ -210632,6 +211780,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Троицкое</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-b0d923db9c2a86</Id>
@@ -210666,6 +211821,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Черкизово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-7a5f44ca7100b5</Id>
@@ -210700,6 +211862,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>садоводческое некоммерческое товарищество Мосрентген</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-7ada359c31a2da</Id>
@@ -210734,6 +211903,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>садовое товарищество Киевский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-cf3f901d3231b5</Id>
@@ -210768,6 +211944,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>СНТ Зеленоград</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-fa9575ba7516d5</Id>
@@ -210802,6 +211985,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Солнечногорск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-d192553eddc3a0</Id>
@@ -210836,6 +212026,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Старая Купавна</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-6350790abfe282</Id>
@@ -210870,6 +212067,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Талдом</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-129cb128bfe85a</Id>
@@ -210904,6 +212108,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Фрязино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-6c980e85278238</Id>
@@ -210938,6 +212149,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Хотьково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-1bbfe08f365ec6</Id>
@@ -210972,6 +212190,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Черноголовка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-07c03136d009e1</Id>
@@ -211006,6 +212231,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Шатура</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-d97c1478a4334f</Id>
@@ -211040,6 +212272,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Электрогорск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-41a9ad8b55ce3a</Id>
@@ -211074,6 +212313,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Электроугли</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-816b8d386b2fb4</Id>
@@ -211108,6 +212354,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Яхрома</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-be2005be3feb65</Id>
@@ -211142,6 +212395,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дзержинск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-138af67032cd2f</Id>
@@ -211176,6 +212436,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ливны</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-28f61093436bc3</Id>
@@ -211210,6 +212477,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Мценск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-104aff071a8ced</Id>
@@ -211244,6 +212518,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Орёл</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-27ed9a8bca1f62</Id>
@@ -211278,6 +212559,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Пенза</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-754fec54caca88</Id>
@@ -211312,6 +212600,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Пермь</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-eeaba8077635be</Id>
@@ -211346,6 +212641,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Гдов</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-da2bf9ca466a67</Id>
@@ -211380,6 +212682,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дно</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-48a13e49aa8ce3</Id>
@@ -211414,6 +212723,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Новоржев</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-79ac800ea7ecdc</Id>
@@ -211448,6 +212764,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Новосокольники</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-c68834d827e01d</Id>
@@ -211482,6 +212805,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Опочка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-7d943a0abc500e</Id>
@@ -211516,6 +212846,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Остров</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-b8c9f8d8ff0181</Id>
@@ -211550,6 +212887,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Порхов</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-8e67df1ff33b48</Id>
@@ -211584,6 +212928,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Пустошка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-c89ce7b9e9f5a6</Id>
@@ -211618,6 +212969,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Себеж</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-8b9dcc4c8c4339</Id>
@@ -211652,6 +213010,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Уфа</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-99877ced197b1a</Id>
@@ -211686,6 +213051,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Буйнакск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-814fc9bba48b65</Id>
@@ -211720,6 +213092,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>город Кизилюрт</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-6c58826a44b16c</Id>
@@ -211754,6 +213133,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дагестанские Огни</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-ebc031d18807ad</Id>
@@ -211788,6 +213174,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дербент</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-444849862e2fd8</Id>
@@ -211822,6 +213215,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Избербаш</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-c78566dfe797a2</Id>
@@ -211856,6 +213256,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Каспийск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-acfc8d55cb2417</Id>
@@ -211890,6 +213297,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Кизляр</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-d1ac6307414775</Id>
@@ -211924,6 +213338,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Хасавюрт</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-48c653be3a48b6</Id>
@@ -211958,6 +213379,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Южно-Сухокумск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-1768de97f1f127</Id>
@@ -211992,6 +213420,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Йошкар-Ола</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-97f4d567e0ae49</Id>
@@ -212026,6 +213461,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ардатов</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-9c5e8147840f17</Id>
@@ -212060,6 +213502,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Инсар</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-74a6cd4f6d60e0</Id>
@@ -212094,6 +213543,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ковылкино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-cab55e0a86d546</Id>
@@ -212128,6 +213584,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Темников</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-f54657cc699db7</Id>
@@ -212162,6 +213625,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Нижнекамск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-6781b9a818faf9</Id>
@@ -212196,6 +213666,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Аксай</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-73d3d694689ffa</Id>
@@ -212230,6 +213707,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Белая Калитва</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-c67afa8a4bb735</Id>
@@ -212264,6 +213748,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Волгодонск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-e7f77b30ccd6d9</Id>
@@ -212298,6 +213789,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ростовская обл., Донецк</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-0a19192562e30b</Id>
@@ -212332,6 +213830,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Зерноград</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-1b251bff0b2412</Id>
@@ -212366,6 +213871,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Каменск-Шахтинский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-3553e8f27b9842</Id>
@@ -212400,6 +213912,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Новочеркасск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-97a1a287fafd74</Id>
@@ -212434,6 +213953,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Новошахтинск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-5faeba45120779</Id>
@@ -212468,6 +213994,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Цимлянск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-b232f39546f0bb</Id>
@@ -212502,6 +214035,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Михайлов</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-5ade48521bf31c</Id>
@@ -212536,6 +214076,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Сасово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-52241d480c0460</Id>
@@ -212570,6 +214117,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Нефтегорск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-3eee95bd33741a</Id>
@@ -212604,6 +214158,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Новокуйбышевск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-c24b56a4025c50</Id>
@@ -212638,6 +214199,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Октябрьск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-e2155568fc8314</Id>
@@ -212672,6 +214240,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Тольятти</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-8890ec4fbc63e5</Id>
@@ -212706,6 +214281,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Балашов</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-04cfb8ff5ce2d8</Id>
@@ -212740,6 +214322,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Калининск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-7a564e790c1a1e</Id>
@@ -212774,6 +214363,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Красноармейск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-68c10542a79aa6</Id>
@@ -212808,6 +214404,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Смоленск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-38278bac8dedaa</Id>
@@ -212842,6 +214445,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Железноводск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-6ef8c1068317e4</Id>
@@ -212876,6 +214486,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Изобильный</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-55f018136a39f3</Id>
@@ -212910,6 +214527,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Кисловодск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-37e9cc865c6239</Id>
@@ -212944,6 +214568,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Минеральные Воды</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-89a1b1a87af482</Id>
@@ -212978,6 +214609,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Михайловск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-b7b4cf65d57bd9</Id>
@@ -213012,6 +214650,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Светлоград</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-a20c3703ccd40b</Id>
@@ -213046,6 +214691,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Бежецк</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-a84140074c9c0d</Id>
@@ -213080,6 +214732,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Бологое</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-be398c83723b1b</Id>
@@ -213114,6 +214773,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Вышний Волочёк</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-7cade4a68979b1</Id>
@@ -213148,6 +214814,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Плавск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-496d50c6e4ff2d</Id>
@@ -213182,6 +214855,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Заокский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-4930f07f66687a</Id>
@@ -213216,6 +214896,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ульяновск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-e97qg-6-06eb2866c1873b</Id>
@@ -213250,6 +214937,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>1100</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ханты-Мансийск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-857c1ed0724a31</Id>
@@ -213284,6 +214978,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дятьково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-4ae106d16e764b</Id>
@@ -213318,6 +215019,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Клинцы</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-f21784c99a8a80</Id>
@@ -213352,6 +215060,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Новозыбков</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-37e4a99efc351b</Id>
@@ -213386,6 +215101,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Шацк</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-ae710e9a6d3fcc</Id>
@@ -213420,6 +215142,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Борисоглебск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-66d2e81b70a557</Id>
@@ -213454,6 +215183,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Калач</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-584fc3ee0ec396</Id>
@@ -213488,6 +215224,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Нововоронеж</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-a97c433fac4460</Id>
@@ -213522,6 +215265,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Острогожск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-cd9fb3e00f697a</Id>
@@ -213556,6 +215306,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Семилуки</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-3bd5361635c053</Id>
@@ -213590,6 +215347,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Донецкая обл., Донецк</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-e91901762b6a40</Id>
@@ -213624,6 +215388,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Мелитополь</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-e2825ba503790b</Id>
@@ -213658,6 +215429,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ивановская обл., Родники</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-1df4717efe724d</Id>
@@ -213692,6 +215470,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Белая Холуница</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-21ebf564c943a5</Id>
@@ -213726,6 +215511,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Вятские Поляны</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-e5a27b99beb616</Id>
@@ -213760,6 +215552,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Зуевка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-bbd806aad9cf8d</Id>
@@ -213794,6 +215593,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Кирово-Чепецк</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-1cdda222db2cae</Id>
@@ -213828,6 +215634,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Котельнич</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-051b2b102f61e7</Id>
@@ -213862,6 +215675,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Луза</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-76a0c10341ef4b</Id>
@@ -213896,6 +215716,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Малмыж</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-7a38e3d736b9a8</Id>
@@ -213930,6 +215757,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Мураши</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-cd9d8f111ea337</Id>
@@ -213964,6 +215798,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Нолинск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-38da7ea60e87d8</Id>
@@ -213998,6 +215839,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Омутнинск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-a28e5cd0331154</Id>
@@ -214032,6 +215880,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Орлов</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-da0a8a2879ef36</Id>
@@ -214066,6 +215921,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Слободской</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-f20e5968e0710e</Id>
@@ -214100,6 +215962,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Сосновка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-3355aa1c498a4c</Id>
@@ -214134,6 +216003,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Уржум</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-b856189f0a127b</Id>
@@ -214168,6 +216044,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Яранск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-f8f64d13196927</Id>
@@ -214202,6 +216085,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Апшеронск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-fa73504e619e8a</Id>
@@ -214236,6 +216126,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ейск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-382e67a24af311</Id>
@@ -214270,6 +216167,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Краснодар</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-f5731937ae8ae5</Id>
@@ -214304,6 +216208,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Луганск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-4e6111794a0a36</Id>
@@ -214338,6 +216249,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Мариуполь</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-b6d26e86679510</Id>
@@ -214372,6 +216290,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ватутинки</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-7a6612891876d6</Id>
@@ -214406,6 +216331,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Кокошкино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-4c2e66cc45f124</Id>
@@ -214440,6 +216372,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Знамя Октября</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-c217fbb52e434d</Id>
@@ -214474,6 +216413,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Коммунарка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-96ab42a5686437</Id>
@@ -214508,6 +216454,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>ЛМС</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-c0195e003e165c</Id>
@@ -214542,6 +216495,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Троицк</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-2f0a6e643b2f48</Id>
@@ -214576,6 +216536,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Апрелевка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-010f27bd36ffc1</Id>
@@ -214610,6 +216577,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Белоозёрский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-20977260aa30ed</Id>
@@ -214644,6 +216618,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Бронницы</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-1d922766624774</Id>
@@ -214678,6 +216659,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Верея</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-a3b176769606bc</Id>
@@ -214712,6 +216700,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Волоколамск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-815afda1da2f07</Id>
@@ -214746,6 +216741,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Высоковск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-138d6240608d9b</Id>
@@ -214780,6 +216782,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Голицыно</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-8ac388d9d3a260</Id>
@@ -214814,6 +216823,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Большое Буньково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-2a640152a6065a</Id>
@@ -214848,6 +216864,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Давыдово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-f60b41251ca3f1</Id>
@@ -214882,6 +216905,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Демихово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-69c6d51b81392c</Id>
@@ -214916,6 +216946,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Островцы</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-de421148765093</Id>
@@ -214950,6 +216987,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Чёрное</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-081c5e8a368b8b</Id>
@@ -214984,6 +217028,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Щербинка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-4a771fe350b6ad</Id>
@@ -215018,6 +217069,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Яковлевское</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-c8cc48e2b5cf3e</Id>
@@ -215052,6 +217110,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дедовск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-bd23f81ea3c7f4</Id>
@@ -215086,6 +217151,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дзержинский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-c9a17daddd3cd4</Id>
@@ -215120,6 +217192,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Загорянский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-c34a1af0de44b6</Id>
@@ -215154,6 +217233,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Красково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-34e3ff6e8ebfd4</Id>
@@ -215188,6 +217274,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Кратово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-db93238e0388a3</Id>
@@ -215222,6 +217315,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Лесной Городок</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-2606947bba019c</Id>
@@ -215256,6 +217356,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Поварово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-892077b52eac89</Id>
@@ -215290,6 +217397,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Московская обл., Родники</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-1884b57ebe3db1</Id>
@@ -215324,6 +217438,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Снегири</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-77750869382c53</Id>
@@ -215358,6 +217479,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Удельная</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-eee69a7b244f79</Id>
@@ -215392,6 +217520,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дрезна</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-3224071cd6f992</Id>
@@ -215426,6 +217561,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Зарайск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-91bb81c80ec51f</Id>
@@ -215460,6 +217602,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Звенигород</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-7f29bc4603c288</Id>
@@ -215494,6 +217643,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Истра</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-20b19f879b00cc</Id>
@@ -215528,6 +217684,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Кашира</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-1c5cb7a9d735e7</Id>
@@ -215562,6 +217725,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Краснозаводск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-37b95819c9138f</Id>
@@ -215596,6 +217766,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Краснознаменск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-36c86dae0eedbb</Id>
@@ -215630,6 +217807,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Кубинка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-c8386e015fb179</Id>
@@ -215664,6 +217848,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Куровское</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-78c42ff16d5825</Id>
@@ -215698,6 +217889,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ликино-Дулёво</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-395a9ab736ce47</Id>
@@ -215732,6 +217930,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Лосино-Петровский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-e82f14b1a5df31</Id>
@@ -215766,6 +217971,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Луховицы</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-35f8c96b1b8a20</Id>
@@ -215800,6 +218012,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Можайск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-1d63c56843b456</Id>
@@ -215834,6 +218053,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Озёры</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-749be9f2e61e4c</Id>
@@ -215868,6 +218094,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Павловский Посад</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-13821808994f5e</Id>
@@ -215902,6 +218135,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Андреевка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-d5071da694f588</Id>
@@ -215936,6 +218176,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Калининец</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-290afe409d4e5e</Id>
@@ -215970,6 +218217,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Новоивановское</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-504841fbf89d82</Id>
@@ -216004,6 +218258,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Серебряные Пруды</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-fa9989cba17266</Id>
@@ -216038,6 +218299,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Старый Городок</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-1c12e1addf00f9</Id>
@@ -216072,6 +218340,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Сычёво</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-35e734bc15dc37</Id>
@@ -216106,6 +218381,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Томилино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-6426521881e40b</Id>
@@ -216140,6 +218422,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Троицкое</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-e7884885bf34d8</Id>
@@ -216174,6 +218463,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Пересвет</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-02cde322a024d1</Id>
@@ -216208,6 +218504,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Авсюнино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-d8ed9601520a72</Id>
@@ -216242,6 +218545,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Барвиха</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-a1a3e0f7bf1f85</Id>
@@ -216276,6 +218586,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Биокомбината</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-8d9c397137aa66</Id>
@@ -216310,6 +218627,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Большевик</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-3583813c623b63</Id>
@@ -216344,6 +218668,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Володарского</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-66785cd590dd0a</Id>
@@ -216378,6 +218709,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Глебовский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-c98e68516104e1</Id>
@@ -216412,6 +218750,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Горки-10</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-1a21271a7b9fe2</Id>
@@ -216446,6 +218791,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дорохово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-7865afa9fadb11</Id>
@@ -216480,6 +218832,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дружба</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-dd93324a5c97f1</Id>
@@ -216514,6 +218873,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дубовая Роща</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-38bbb9ddbf2319</Id>
@@ -216548,6 +218914,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Лесные Поляны</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-98efe40bff9c7a</Id>
@@ -216582,6 +218955,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Любучаны</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-7cd4966f65b16d</Id>
@@ -216616,6 +218996,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Новосиньково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-508db5f8b02f52</Id>
@@ -216650,6 +219037,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Оболенск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-610ddb418abdaf</Id>
@@ -216684,6 +219078,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Первомайский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-51672185806b78</Id>
@@ -216718,6 +219119,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Пролетарский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-93f3f5077b4016</Id>
@@ -216752,6 +219160,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Развилка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-37ca171d959b08</Id>
@@ -216786,6 +219201,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Реммаш</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-5812336751fdae</Id>
@@ -216820,6 +219242,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Старый Городок</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-4981acbc3c3ff7</Id>
@@ -216854,6 +219283,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Шатурторф</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-e4247779c0a7d4</Id>
@@ -216888,6 +219324,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Электроизолятор</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-04ed792f48750b</Id>
@@ -216922,6 +219365,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Протвино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-3320ea8a6371af</Id>
@@ -216956,6 +219406,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Пущино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-96ecd39d47e453</Id>
@@ -216990,6 +219447,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Рошаль</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-12c4d3a0c7c033</Id>
@@ -217024,6 +219488,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Белоомут</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-fba7039ca983fc</Id>
@@ -217058,6 +219529,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Богородское</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-dcd56b5ef5f47d</Id>
@@ -217092,6 +219570,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Большие Вязёмы</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-b9d39969574d43</Id>
@@ -217126,6 +219611,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Большие Дворы</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-fd65ae779ee4db</Id>
@@ -217160,6 +219652,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Быково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-c333d3e27047b9</Id>
@@ -217194,6 +219693,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Вербилки</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-da9a4ae96b876f</Id>
@@ -217228,6 +219734,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Деденево</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-da4ba71426c2db</Id>
@@ -217262,6 +219775,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Запрудня</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-d34653424451a5</Id>
@@ -217296,6 +219816,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Заречье</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-dd8ccddb370e35</Id>
@@ -217330,6 +219857,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Икша</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-89331baf16dfea</Id>
@@ -217364,6 +219898,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ильинский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-afe986deda3ff4</Id>
@@ -217398,6 +219939,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>имени Воровского</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-4f9790bc68dd35</Id>
@@ -217432,6 +219980,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Лесной</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-a303ba18560915</Id>
@@ -217466,6 +220021,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Лотошино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-e4a4f2f37829d0</Id>
@@ -217500,6 +220062,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Малаховка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-0aa4f583344e04</Id>
@@ -217534,6 +220103,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Малино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-8cb118244a9c3a</Id>
@@ -217568,6 +220144,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Менделеево</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-cfb38196170063</Id>
@@ -217602,6 +220185,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Михнево</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-cde0ce64f78aa0</Id>
@@ -217636,6 +220226,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Монино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-a367dcdfacc255</Id>
@@ -217670,6 +220267,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Нахабино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-9da68b905689f7</Id>
@@ -217704,6 +220308,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Некрасовский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-241af0407a595b</Id>
@@ -217738,6 +220349,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Обухово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-b5a12f9d877a43</Id>
@@ -217772,6 +220390,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Октябрьский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-778e62e94710ae</Id>
@@ -217806,6 +220431,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Правдинский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-4b6e464e6bc9ad</Id>
@@ -217840,6 +220472,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Решетниково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-9feb2d93b9cf41</Id>
@@ -217874,6 +220513,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ржавки</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-d0a68e1a8a71d4</Id>
@@ -217908,6 +220554,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Свердловский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-e391ebba043d6c</Id>
@@ -217942,6 +220595,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Селятино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-1f0c10f19b3b8a</Id>
@@ -217976,6 +220636,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Скоропусковский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-51442d74a3117d</Id>
@@ -218010,6 +220677,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Столбовая</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-f9df5cd7566ed0</Id>
@@ -218044,6 +220718,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Сычёво</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-3b78c710be8c63</Id>
@@ -218078,6 +220759,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Тучково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-8971d2ec7fac51</Id>
@@ -218112,6 +220800,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Уваровка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-34282b476666cb</Id>
@@ -218146,6 +220841,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Фряново</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-4abf1a7e1720f8</Id>
@@ -218180,6 +220882,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Хорлово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-bfd3ee3c27f3b4</Id>
@@ -218214,6 +220923,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Черусти</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-a8a312e3e00b81</Id>
@@ -218248,6 +220964,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Шаховская</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-cf1a23803533f0</Id>
@@ -218282,6 +221005,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Руза</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-8f2ef6b6cf6d73</Id>
@@ -218316,6 +221046,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Воскресенское</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-c4b7e3c0e0008b</Id>
@@ -218350,6 +221087,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Марфино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-da739cb456aa81</Id>
@@ -218384,6 +221128,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Новопетровское</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-3e6162dcc804a6</Id>
@@ -218418,6 +221169,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Павловская Слобода</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-ca49127c3c0f5e</Id>
@@ -218452,6 +221210,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Речицы</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-7fbae0e8e8928e</Id>
@@ -218486,6 +221251,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Рогачёво</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-2af448f434919f</Id>
@@ -218520,6 +221292,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Рождествено</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-3b1d03f7725560</Id>
@@ -218554,6 +221333,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Троицкое</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-b0d923db9c2a86</Id>
@@ -218588,6 +221374,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Черкизово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-7a5f44ca7100b5</Id>
@@ -218622,6 +221415,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>садоводческое некоммерческое товарищество Мосрентген</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-7ada359c31a2da</Id>
@@ -218656,6 +221456,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>садовое товарищество Киевский</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-cf3f901d3231b5</Id>
@@ -218690,6 +221497,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>СНТ Зеленоград</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-fa9575ba7516d5</Id>
@@ -218724,6 +221538,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Солнечногорск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-d192553eddc3a0</Id>
@@ -218758,6 +221579,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Старая Купавна</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-6350790abfe282</Id>
@@ -218792,6 +221620,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Талдом</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-129cb128bfe85a</Id>
@@ -218826,6 +221661,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Фрязино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-6c980e85278238</Id>
@@ -218860,6 +221702,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Хотьково</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-1bbfe08f365ec6</Id>
@@ -218894,6 +221743,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Черноголовка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-07c03136d009e1</Id>
@@ -218928,6 +221784,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Шатура</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-d97c1478a4334f</Id>
@@ -218962,6 +221825,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Электрогорск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-41a9ad8b55ce3a</Id>
@@ -218996,6 +221866,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Электроугли</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-816b8d386b2fb4</Id>
@@ -219030,6 +221907,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Яхрома</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-138af67032cd2f</Id>
@@ -219064,6 +221948,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ливны</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-28f61093436bc3</Id>
@@ -219098,6 +221989,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Мценск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-290b0508b2c25e</Id>
@@ -219132,6 +222030,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Кузнецк</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-da2bf9ca466a67</Id>
@@ -219166,6 +222071,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дно</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-23f402ccdee03c</Id>
@@ -219200,6 +222112,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Невель</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-48a13e49aa8ce3</Id>
@@ -219234,6 +222153,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Новоржев</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-79ac800ea7ecdc</Id>
@@ -219268,6 +222194,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Новосокольники</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-c68834d827e01d</Id>
@@ -219302,6 +222235,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Опочка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-f7d1c27764858f</Id>
@@ -219336,6 +222276,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Печоры</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-b8c9f8d8ff0181</Id>
@@ -219370,6 +222317,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Порхов</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-8e67df1ff33b48</Id>
@@ -219404,6 +222358,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Пустошка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-0efb6e41387858</Id>
@@ -219438,6 +222399,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Пыталово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-c89ce7b9e9f5a6</Id>
@@ -219472,6 +222440,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Себеж</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-99877ced197b1a</Id>
@@ -219506,6 +222481,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Буйнакск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-814fc9bba48b65</Id>
@@ -219540,6 +222522,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>город Кизилюрт</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-6c58826a44b16c</Id>
@@ -219574,6 +222563,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дагестанские Огни</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-ebc031d18807ad</Id>
@@ -219608,6 +222604,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Дербент</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-444849862e2fd8</Id>
@@ -219642,6 +222645,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Избербаш</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-c78566dfe797a2</Id>
@@ -219676,6 +222686,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Каспийск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-acfc8d55cb2417</Id>
@@ -219710,6 +222727,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Кизляр</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-d1ac6307414775</Id>
@@ -219744,6 +222768,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Хасавюрт</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-48c653be3a48b6</Id>
@@ -219778,6 +222809,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Южно-Сухокумск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-97f4d567e0ae49</Id>
@@ -219812,6 +222850,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ардатов</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-9c5e8147840f17</Id>
@@ -219846,6 +222891,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Инсар</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-74a6cd4f6d60e0</Id>
@@ -219880,6 +222932,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ковылкино</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-ceb7c2c69d06e2</Id>
@@ -219914,6 +222973,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Рузаевка</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-cab55e0a86d546</Id>
@@ -219948,6 +223014,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Темников</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-6781b9a818faf9</Id>
@@ -219982,6 +223055,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Аксай</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-18b1fa4b540bb1</Id>
@@ -220016,6 +223096,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>город Морозовск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-e7f77b30ccd6d9</Id>
@@ -220050,6 +223137,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ростовская обл., Донецк</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-2faa6ab1f9e3c2</Id>
@@ -220084,6 +223178,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Зверево</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-0a19192562e30b</Id>
@@ -220118,6 +223219,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Зерноград</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-52241d480c0460</Id>
@@ -220152,6 +223260,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Нефтегорск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-c24b56a4025c50</Id>
@@ -220186,6 +223301,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Октябрьск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-7a564e790c1a1e</Id>
@@ -220220,6 +223342,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Красноармейск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-a20c3703ccd40b</Id>
@@ -220254,6 +223383,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Бежецк</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-a84140074c9c0d</Id>
@@ -220288,6 +223424,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Бологое</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-37a77d4bc4ecf9</Id>
@@ -220322,6 +223465,13 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Болохово</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
   <Ad>
     <Id>chug-o47pg-2-06eb2866c1873b</Id>
@@ -220356,5 +223506,12 @@
     <StorageType>Контейнеры для хранения</StorageType>
     <Volume>770</Volume>
     <WholesaleTypePredict2Param>не опт</WholesaleTypePredict2Param>
+    <Promo>Manual</Promo>
+    <PromoManualOptions>
+      <Item>
+        <Region>Ханты-Мансийск</Region>
+        <Bid>6</Bid>
+      </Item>
+    </PromoManualOptions>
   </Ad>
 </Ads>
