@@ -1,0 +1,24 @@
+name: Apply BAK feed
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply staged XML
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/bak-feed
+          gh release download bak-feed-staging-20261225 --pattern feed.xml --dir /tmp/bak-feed
+          test -s /tmp/bak-feed/feed.xml
+          cp /tmp/bak-feed/feed.xml "Мусорные контейнеры/Баки и бункеры ТБО/feed.xml"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "Мусорные контейнеры/Баки и бункеры ТБО/feed.xml"
+          git diff --cached --quiet && exit 0
+          git commit -m "Update TBO feed covers and schedule"
+          git push
