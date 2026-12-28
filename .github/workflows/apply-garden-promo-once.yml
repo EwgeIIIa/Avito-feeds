@@ -1,0 +1,45 @@
+name: Apply garden promotion once
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update promotion in existing feed
+        run: |
+          python3 - <<'PY'
+          import hashlib, re
+          from pathlib import Path
+          p=Path('Мусорные контейнеры/Производство баков/feed.xml')
+          source=p.read_bytes()
+          assert hashlib.sha256(source).hexdigest()=='24f7681b23a170335ac57a96e7039f4c91c0adff76e642eeca89fce8781b9888'
+          s=source.decode('utf-8')
+          million={'adv0065','yhg7395','yhg7398','7886282778','yhg7399','adv0096','adv0172','adv0201','pmb2149','pmb2506'}
+          counts={'million':0,'other':0}
+          def update(m):
+              b=m.group()
+              if '<Category>Ремонт и строительство</Category>' not in b or '<GoodsType>Для сада и дачи</GoodsType>' not in b: return b
+              ident=re.search(r'<Id>(.*?)</Id>',b).group(1)
+              bid='6' if ident in million else '4'
+              assert '<Promo>Manual</Promo>' in b and '<PromoManualOptions>' in b
+              assert b.count('<Bid>')==1 and b.count('<PromoBidcorrectionsPlacement>')==1
+              b=re.sub(r'(<Bid>).*?(</Bid>)',lambda x:x.group(1)+bid+x.group(2),b,count=1)
+              b=re.sub(r'<PromoBidcorrectionsPlacement>.*?</PromoBidcorrectionsPlacement>','<PromoBidcorrectionsPlacement>3</PromoBidcorrectionsPlacement>',b,count=1)
+              counts['million' if bid=='6' else 'other']+=1
+              return b
+          s=re.sub(r'<Ad>.*?</Ad>',update,s,flags=re.S)
+          assert counts=={'million':10,'other':762},counts
+          out=s.encode('utf-8')
+          assert hashlib.sha256(out).hexdigest()=='a171f948ae16b17059def9572dab69062e7c1c9af1f1cf54a6949c48069d7646'
+          p.write_bytes(out)
+          print(counts)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "Мусорные контейнеры/Производство баков/feed.xml"
+          git diff --cached --quiet && exit 0
+          git commit -m "Set garden promotion bids 6 and 4 with multiplier 3"
+          git push
